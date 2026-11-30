@@ -1,0 +1,4 @@
+﻿ticker,name,price,ma50,vs_ma50,vol_ratio,trend_score,pattern,bottom1,bottom2,neckline,dist_from_neckline,market,pivot_price,distance,vol_dryup
+090430,아모레퍼시픽,138100,134632,+2.6%,2.0x,6/7,Double Bottom,123100.0,125900.0,134200.0,+2.9%,KOSPI,,,
+089860,롯데렌탈,58700,53232,+10.3%,0.4x,7/7,Pivot Setup,,,,,KOSPI,58800.0,-0.2%,0.2x avg
+012030,DB,2485,2173,+14.3%,1.1x,7/7,Pivot Setup,,,,,KOSPI,2510.0,-1.0%,0.5x avg
