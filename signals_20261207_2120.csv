@@ -1,0 +1,6 @@
+﻿ticker,name,price,ma50,vs_ma50,vol_ratio,trend_score,pattern,bottom1,bottom2,neckline,dist_from_neckline,market,pivot_price,distance,vol_dryup,box_high,box_range,breakout,pivot_dryup
+006360,GS건설,32650,29891,+9.2%,1.2x,6/7,Double Bottom,25600.0,24700.0,31700.0,+3.0%,KOSPI,,,,,,,
+089860,롯데렌탈,58200,54155,+7.5%,0.0x,7/7,Pivot Setup,,,,,KOSPI,58900.0,-1.2%,0.4x avg,,,,
+079160,CJ CGV,5660,5162,+9.6%,2.1x,6/7,Flat Base Breakout,,,,,KOSPI,,,,5560.0,12.8%,+1.8%,False
+272450,진에어,8670,6631,+30.7%,0.8x,6/7,Pivot Setup,,,,,KOSPI,8600.0,+0.8%,0.4x avg,,,,
+069510,에스텍,26100,17971,+45.2%,0.4x,6/7,Pivot Setup,,,,,KOSDAQ,26600.0,-1.9%,0.3x avg,,,,
