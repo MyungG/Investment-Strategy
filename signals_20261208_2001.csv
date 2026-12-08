@@ -1,0 +1,5 @@
+﻿ticker,name,price,ma50,vs_ma50,vol_ratio,trend_score,pattern,bottom1,bottom2,neckline,dist_from_neckline,market,pivot_price,distance,vol_dryup
+086790,하나금융지주,126400,122306,+3.3%,1.0x,6/7,Double Bottom,113100.0,118000.0,126800.0,-0.3%,KOSPI,,,
+006360,GS건설,32500,29846,+8.9%,0.6x,6/7,Double Bottom,25600.0,24700.0,31700.0,+2.5%,KOSPI,,,
+089860,롯데렌탈,58400,54331,+7.5%,0.2x,7/7,Pivot Setup,,,,,KOSPI,58900.0,-0.8%,0.3x avg
+141000,비아트론,12950,11479,+12.8%,1.0x,6/7,Double Bottom,8710.0,8700.0,12810.0,+1.1%,KOSDAQ,,,
