@@ -1,0 +1,6 @@
+﻿ticker,name,price,ma50,vs_ma50,vol_ratio,trend_score,pattern,bottom1,bottom2,neckline,dist_from_neckline,market,pivot_price,distance,vol_dryup
+090430,아모레퍼시픽,138800,134958,+2.8%,0.5x,6/7,Double Bottom,123100.0,125900.0,134200.0,+3.4%,KOSPI,,,
+077500,유니퀘스트,13550,10930,+24.0%,3.2x,6/7,Double Bottom,9080.0,9320.0,13500.0,+0.4%,KOSPI,,,
+489460,바이오비쥬,19290,15014,+28.5%,0.4x,7/7,Pivot Setup,,,,,KOSDAQ,19240.0,+0.3%,0.7x avg
+051160,지어소프트,18530,14727,+25.8%,1.2x,7/7,Pivot Setup,,,,,KOSDAQ,18620.0,-0.5%,0.8x avg
+141000,비아트론,14700,11896,+23.6%,0.7x,6/7,Pivot Setup,,,,,KOSDAQ,14430.0,+1.9%,0.7x avg
