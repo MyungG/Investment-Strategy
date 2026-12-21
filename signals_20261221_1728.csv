@@ -1,0 +1,6 @@
+﻿ticker,name,price,ma50,vs_ma50,vol_ratio,trend_score,pattern,pivot_price,distance,vol_dryup,market,box_high,box_range,breakout,pivot_dryup,bottom1,bottom2,neckline,dist_from_neckline
+020560,아시아나항공,8550,8056,+6.1%,0.0x,6/7,Pivot Setup,8720.0,-1.9%,0.0x avg,KOSPI,,,,,,,,
+005500,삼진제약,22700,19614,+15.7%,7.0x,7/7,Flat Base Breakout,,,,KOSPI,20950.0,13.5%,+8.4%,True,,,,
+036540,SFA반도체,9660,8615,+12.1%,0.6x,7/7,Double Bottom,,,,KOSDAQ,,,,,7980.0,8020.0,9500.0,+1.7%
+069510,에스텍,29250,20774,+40.8%,0.3x,7/7,Pivot Setup,29250.0,+0.0%,0.3x avg,KOSDAQ,,,,,,,,
+140070,서플러스글로벌,2325,2118,+9.7%,0.9x,6/7,Pivot Setup,2315.0,+0.4%,0.5x avg,KOSDAQ,,,,,,,,
