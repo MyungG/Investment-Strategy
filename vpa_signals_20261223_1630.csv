@@ -1,0 +1,381 @@
+﻿ticker,name,price,vol_ratio,vs_ma50,pattern,patterns,signal
+034020,두산에너빌리티,57200,2.4x,+12.7%,Effort vs Result,Effort vs Result,bullish
+010130,고려아연,1088000,2.9x,+20.8%,Effort vs Result,Effort vs Result,bullish
+267260,HD현대일렉트릭,555000,0.4x,+19.1%,No Supply,No Supply,bullish
+051910,LG화학,265000,0.5x,+11.6%,No Supply,No Supply,bullish
+272210,한화시스템,71200,0.7x,+15.3%,No Supply,No Supply,bullish
+000720,현대건설,92000,2.4x,+11.9%,Effort vs Result,Effort vs Result,bullish
+064400,LG씨엔에스,97500,0.5x,+23.2%,Testing,Testing,bullish
+128940,한미약품,448000,0.6x,+1.7%,No Supply,No Supply,bullish
+088980,맥쿼리인프라,9740,2.1x,+1.0%,Effort vs Result,Effort vs Result,bullish
+018880,한온시스템,3930,2.6x,+14.1%,Effort vs Result,Effort vs Result,bullish
+052690,한전기술,88100,3.1x,+11.8%,Effort vs Result,Effort vs Result,bullish
+457190,이수스페셜티케미컬,89200,0.5x,+12.8%,No Supply,No Supply,bullish
+089860,롯데렌탈,58300,0.1x,+4.0%,Testing,Testing,bullish
+006040,동원산업,40250,2.2x,+18.1%,Effort vs Result,Effort vs Result,bullish
+020560,아시아나항공,8550,0.0x,+5.9%,Testing,Testing,bullish
+229640,LS에코에너지,51400,7.0x,+16.5%,Effort vs Result,Effort vs Result,bullish
+001430,세아베스틸지주,38050,0.6x,+13.2%,No Supply,No Supply,bullish
+051915,LG화학우,117900,0.5x,+9.4%,No Supply,No Supply,bullish
+285130,SK케미칼,45800,0.5x,+8.0%,No Supply,No Supply + Testing,bullish
+268280,미원에스씨,137900,2.8x,+5.8%,Effort vs Result,Effort vs Result,bullish
+027410,BGF,5520,2.9x,+46.4%,Effort vs Result,Effort vs Result,bullish
+456040,OCI,56100,0.6x,+1.0%,No Supply,No Supply,bullish
+012030,DB,2730,3.3x,+16.8%,Effort vs Result,Effort vs Result,bullish
+003545,대신증권우,19340,0.6x,+3.9%,No Supply,No Supply,bullish
+009900,명신산업,7540,0.4x,+3.5%,Testing,Testing,bullish
+272450,진에어,7430,0.3x,+2.9%,No Supply,No Supply + Testing,bullish
+170900,동아에스티,36400,0.7x,+5.7%,No Supply,No Supply,bullish
+001230,동국홀딩스,2255,2.4x,+23.6%,Effort vs Result,Effort vs Result,bullish
+000700,유수홀딩스,12850,1.8x,+78.8%,Stopping Volume,Stopping Volume,bullish
+130660,한전산업,10210,3.7x,+5.9%,Effort vs Result,Effort vs Result,bullish
+044820,코스맥스비티아이,32250,3.9x,+30.7%,Effort vs Result,Effort vs Result,bullish
+02826K,삼성물산우B,202500,0.4x,+7.4%,No Supply,No Supply,bullish
+286940,롯데이노베이트,19670,0.5x,+12.3%,No Supply,No Supply,bullish
+126720,수산인더스트리,20250,2.1x,+6.1%,Effort vs Result,Effort vs Result,bullish
+000430,대원강업,4520,2.4x,+10.8%,Effort vs Result,Effort vs Result,bullish
+004430,송원산업,10510,0.5x,+1.9%,Testing,Testing,bullish
+034120,SBS,13430,0.3x,+8.7%,No Supply,No Supply + Testing,bullish
+058430,포스코스틸리온,4090,2.2x,+5.6%,Effort vs Result,Effort vs Result,bullish
+000050,경방,8480,2.7x,+9.4%,Effort vs Result,Effort vs Result,bullish
+004310,현대약품,7310,0.2x,+7.6%,No Supply,No Supply,bullish
+035510,신세계 I&C,16960,0.5x,+17.5%,Testing,Testing,bullish
+487570,HS효성,59900,3.8x,+24.7%,Effort vs Result,Effort vs Result,bullish
+001080,MH머트리얼즈,6020,3.9x,+27.2%,Effort vs Result,Effort vs Result,bullish
+016580,환인제약,11310,3.6x,+6.0%,Effort vs Result,Effort vs Result,bullish
+03473K,SK우,372000,0.1x,+2.4%,No Supply,No Supply,bullish
+339770,교촌에프앤비,4125,2.2x,+6.9%,Effort vs Result,Effort vs Result,bullish
+105840,우진,10300,2.8x,+11.0%,Effort vs Result,Effort vs Result,bullish
+003220,대원제약,8310,3.4x,+5.8%,Effort vs Result,Effort vs Result,bullish
+234080,JW생명과학,10950,2.5x,+2.5%,Stopping Volume,Stopping Volume,bullish
+015230,대창단조,6080,2.4x,+5.6%,Effort vs Result,Effort vs Result,bullish
+005960,동부건설,7350,4.2x,+5.0%,Effort vs Result,Effort vs Result,bullish
+020120,키다리스튜디오,4225,0.3x,+12.7%,No Supply,No Supply,bullish
+000970,한국주철관,6540,2.3x,+2.3%,Stopping Volume,Stopping Volume,bullish
+009580,무림P&P,1838,0.2x,+11.7%,Testing,Testing,bullish
+012200,계양전기,3040,0.2x,+11.3%,Testing,Testing,bullish
+058850,KTcs,2560,0.3x,+12.7%,Testing,Testing,bullish
+010100,한국무브넥스,3450,0.5x,+8.3%,Testing,Testing,bullish
+084670,동양고속,35500,0.2x,+7.7%,No Supply,No Supply,bullish
+123690,한국화장품,6400,0.2x,+4.2%,Testing,Testing,bullish
+079430,현대리바트,5020,1.7x,-1.6%,Stopping Volume,Stopping Volume,bullish
+001275,부국증권우,30600,0.5x,+2.8%,No Supply,No Supply,bullish
+070960,모나용평,1879,0.5x,+2.7%,No Supply,No Supply,bullish
+214330,금호에이치티,8360,0.5x,+22.8%,No Supply,No Supply,bullish
+058860,KTis,2735,0.5x,+5.4%,Testing,Testing,bullish
+363280,티와이홀딩스,1834,0.1x,+0.1%,No Supply,No Supply + Testing,bullish
+007590,동방아그로,5620,1.7x,+2.9%,Stopping Volume,Stopping Volume,bullish
+004830,덕성,4230,0.4x,+21.0%,No Supply,No Supply,bullish
+018500,동원모빌리티,1333,0.2x,+3.7%,No Supply,No Supply,bullish
+004540,깨끗한나라,1620,0.1x,+18.0%,No Supply,No Supply,bullish
+006980,우성,19230,0.3x,+2.8%,Testing,Testing,bullish
+000220,유유제약,3800,0.4x,+1.3%,Testing,Testing,bullish
+000230,일동홀딩스,5170,2.0x,-4.2%,Stopping Volume,Stopping Volume,bullish
+071090,하이스틸,2920,0.2x,+1.2%,Testing,Testing,bullish
+009200,무림페이퍼,1412,0.3x,+2.6%,Testing,Testing,bullish
+129260,인터지스,1926,0.2x,+5.5%,Testing,Testing,bullish
+000910,유니온,3630,13.5x,+46.3%,Effort vs Result,Effort vs Result,bullish
+006890,태경케미컬,4600,0.4x,+3.1%,No Supply,No Supply,bullish
+004410,서울식품,1264,1.5x,-6.0%,Stopping Volume,Stopping Volume,bullish
+012170,아센디오,3115,1.9x,-3.5%,Stopping Volume,Stopping Volume,bullish
+011420,갤럭시아에스엠,1187,0.1x,+2.1%,Testing,Testing,bullish
+033250,체시스,4590,0.5x,+4.6%,No Supply,No Supply,bullish
+025890,한국주강,2580,0.2x,+0.9%,No Supply,No Supply + Testing,bullish
+012160,영흥,1815,0.2x,+3.4%,No Supply,No Supply + Testing,bullish
+006345,대원전선우,9360,0.1x,+10.2%,No Supply,No Supply,bullish
+093240,형지엘리트,1803,0.3x,+12.9%,No Supply,No Supply,bullish
+33637K,솔루스첨단소재1우,1255,2.7x,-11.5%,Stopping Volume,Stopping Volume,bullish
+00499K,롯데지주우,25500,0.2x,+9.2%,No Supply,No Supply + Testing,bullish
+005360,모나미,956,0.3x,+0.1%,No Supply,No Supply + Testing,bullish
+004255,NPC우,1942,0.1x,+4.7%,No Supply,No Supply,bullish
+000325,노루홀딩스우,28400,0.2x,+2.4%,No Supply,No Supply + Testing,bullish
+012205,계양전기우,5110,0.3x,+9.2%,Testing,Testing,bullish
+090355,노루페인트우,12500,0.0x,+2.5%,Testing,Testing,bullish
+004545,깨끗한나라우,6380,0.6x,+30.7%,No Supply,No Supply,bullish
+247540,에코프로비엠,96300,0.5x,+3.5%,No Supply,No Supply,bullish
+000250,삼천당제약,190200,0.5x,+3.7%,No Supply,No Supply,bullish
+108490,로보티즈,261500,0.4x,+1.4%,No Supply,No Supply + Testing,bullish
+298380,에이비엘바이오,51900,0.4x,+19.7%,No Supply,No Supply,bullish
+437730,삼현,76300,0.3x,+35.9%,No Supply,No Supply + Testing,bullish
+141080,리가켐바이오,65800,0.4x,+3.8%,No Supply,No Supply + Testing,bullish
+058610,에스피지,104100,0.3x,+18.2%,No Supply,No Supply + Testing,bullish
+030530,원익홀딩스,29400,0.3x,+0.7%,No Supply,No Supply + Testing,bullish
+319400,현대무벡스,18660,0.4x,+6.7%,No Supply,No Supply + Testing,bullish
+237690,에스티팜,84200,0.5x,+5.2%,No Supply,No Supply,bullish
+078600,대주전자재료,101000,0.5x,+5.9%,No Supply,No Supply + Testing,bullish
+086450,DK센텔리안,25800,0.4x,+2.0%,No Supply,No Supply + Testing,bullish
+082920,비츠로셀,23600,0.6x,+5.1%,No Supply,No Supply,bullish
+476830,알지노믹스,32100,0.5x,+28.1%,No Supply,No Supply,bullish
+456160,지투지바이오,53100,0.7x,+24.1%,No Supply,No Supply,bullish
+090710,휴림로봇,6800,0.4x,+14.2%,No Supply,No Supply + Testing,bullish
+038500,삼표시멘트,7180,10.0x,+26.9%,Effort vs Result,Effort vs Result,bullish
+491000,리브스메드,30650,4.8x,-26.1%,Stopping Volume,Stopping Volume,bullish
+466100,클로봇,24400,0.4x,+18.1%,No Supply,No Supply,bullish
+126340,비나텍,103100,0.3x,+5.5%,No Supply,No Supply + Testing,bullish
+041960,코미팜,8860,0.6x,+0.5%,No Supply,No Supply,bullish
+079940,가비아,48750,0.3x,+2.9%,Testing,Testing,bullish
+137400,피엔티,26550,0.5x,+1.4%,No Supply,No Supply,bullish
+476060,온코닉테라퓨틱스,13410,0.4x,+8.4%,No Supply,No Supply + Testing,bullish
+222080,SFA넥셀,7200,0.6x,+0.5%,No Supply,No Supply,bullish
+042000,카페24,22300,0.3x,+30.1%,No Supply,No Supply,bullish
+174900,앱클론,24650,0.3x,+11.5%,No Supply,No Supply + Testing,bullish
+448900,한국피아이엠,81000,0.4x,+48.9%,No Supply,No Supply + Testing,bullish
+376300,디어유,20750,0.4x,+0.6%,No Supply,No Supply + Testing,bullish
+124500,아이티센글로벌,20800,0.7x,+1.1%,No Supply,No Supply,bullish
+397030,에이프릴바이오,17500,0.4x,+25.5%,No Supply,No Supply,bullish
+236200,슈프리마,67800,0.3x,+19.2%,No Supply,No Supply,bullish
+399720,가온칩스,35000,0.3x,+1.9%,Testing,Testing,bullish
+368770,파이버프로,12130,0.5x,+12.7%,No Supply,No Supply,bullish
+078160,메디포스트,10120,0.6x,+11.6%,No Supply,No Supply,bullish
+475830,오름테라퓨틱,18080,0.5x,+13.3%,No Supply,No Supply,bullish
+060720,KH바텍,16440,0.3x,+27.0%,No Supply,No Supply,bullish
+486990,노타,17340,0.5x,+20.6%,No Supply,No Supply + Testing,bullish
+025770,한국정보통신,9910,0.1x,+17.6%,No Supply,No Supply,bullish
+332570,PS일렉트로닉스,7950,0.5x,+15.0%,No Supply,No Supply,bullish
+460930,현대힘스,10330,0.5x,+4.8%,No Supply,No Supply,bullish
+389500,에스비비테크,48600,0.5x,+28.9%,No Supply,No Supply + Testing,bullish
+136540,윈스테크넷,26200,0.2x,+82.8%,No Supply,No Supply,bullish
+455900,엔젤로보틱스,20850,0.4x,+10.7%,Testing,Testing,bullish
+117730,티로보틱스,14210,0.2x,+9.5%,Testing,Testing,bullish
+064260,다날,4045,0.3x,+5.1%,No Supply,No Supply + Testing,bullish
+234340,헥토파이낸셜,21650,0.3x,+11.7%,No Supply,No Supply + Testing,bullish
+488900,비츠로넥스텍,9800,0.5x,+18.7%,No Supply,No Supply,bullish
+049070,인탑스,17860,0.3x,+10.6%,No Supply,No Supply + Testing,bullish
+068930,디지털대성,10360,0.5x,+5.1%,Testing,Testing,bullish
+190510,나무가,19260,0.2x,+12.9%,Testing,Testing,bullish
+298830,슈어소프트테크,5040,0.6x,+30.0%,No Supply,No Supply,bullish
+439090,마녀공장,16370,0.1x,+4.2%,Testing,Testing,bullish
+110990,디아이티,13740,0.5x,+3.7%,Testing,Testing,bullish
+006910,보성파워텍,5090,3.2x,+7.4%,Effort vs Result,Effort vs Result,bullish
+108860,셀바스AI,8640,0.6x,+11.3%,No Supply,No Supply,bullish
+065710,서호전기,42800,2.3x,-0.9%,Stopping Volume,Stopping Volume,bullish
+214180,헥토이노베이션,16610,0.3x,+16.1%,No Supply,No Supply,bullish
+394280,오픈엣지테크놀로지,8170,0.5x,+13.9%,No Supply,No Supply,bullish
+199430,케이엔알시스템,19100,0.5x,+19.4%,No Supply,No Supply,bullish
+114190,강원에너지,8350,11.5x,+13.8%,Effort vs Result,Effort vs Result,bullish
+039830,오로라,19330,0.2x,+27.5%,No Supply,No Supply,bullish
+304100,솔트룩스,16020,0.4x,+22.0%,No Supply,No Supply + Testing,bullish
+232680,라온로보틱스,14890,0.2x,+17.5%,No Supply,No Supply + Testing,bullish
+308430,셀비온,15200,3.0x,+21.0%,Effort vs Result,Effort vs Result,bullish
+064550,바이오니아,7600,0.7x,+7.0%,No Supply,No Supply,bullish
+158430,아톤,7970,0.2x,+34.5%,No Supply,No Supply,bullish
+439960,코스모로보틱스,5940,0.2x,+16.2%,No Supply,No Supply + Testing,bullish
+0011T0,채비,4060,0.7x,+3.9%,No Supply,No Supply,bullish
+264850,이랜시스,6310,0.2x,+16.7%,No Supply,No Supply + Testing,bullish
+086670,비엠티,18450,0.6x,+12.0%,No Supply,No Supply,bullish
+012860,모베이스전자,2525,0.2x,+14.6%,No Supply,No Supply + Testing,bullish
+452450,피아이이,5000,0.5x,+8.6%,No Supply,No Supply + Testing,bullish
+445090,에이직랜드,16250,0.3x,+1.2%,No Supply,No Supply,bullish
+464080,에스오에스랩,9670,0.3x,+12.8%,No Supply,No Supply,bullish
+122990,와이솔,6700,0.2x,+3.9%,Testing,Testing,bullish
+038390,레드캡투어,9900,0.5x,+0.4%,Testing,Testing,bullish
+013990,아가방컴퍼니,5000,0.1x,+1.0%,No Supply,No Supply,bullish
+357550,석경에이티,30300,0.3x,+2.7%,No Supply,No Supply + Testing,bullish
+289080,SV인베스트먼트,2725,0.3x,+15.4%,No Supply,No Supply,bullish
+061090,세나테크놀로지,30050,0.5x,+8.6%,Testing,Testing,bullish
+950140,잉글우드랩,8200,0.4x,+15.1%,No Supply,No Supply,bullish
+443670,에스피소프트,6780,0.3x,+21.2%,No Supply,No Supply,bullish
+459510,나우로보틱스,12390,0.3x,+3.6%,No Supply,No Supply + Testing,bullish
+143160,아이디스,14850,0.1x,+4.1%,Testing,Testing,bullish
+011040,경동제약,5070,1.6x,+2.0%,Stopping Volume,Stopping Volume,bullish
+094840,슈프리마에이치큐,15090,0.3x,+14.3%,No Supply,No Supply,bullish
+035080,그래디언트,13430,2.1x,+13.2%,Effort vs Result,Effort vs Result,bullish
+118990,모트렉스,6120,0.5x,+10.1%,No Supply,No Supply + Testing,bullish
+101970,우양에이치씨,10050,2.3x,+19.2%,Effort vs Result,Effort vs Result,bullish
+260970,에스앤디,51000,1.9x,-3.8%,Stopping Volume,Stopping Volume,bullish
+240550,동방메디컬,7000,0.4x,+20.0%,No Supply,No Supply,bullish
+059120,아진엑스텍,7850,0.4x,+19.0%,No Supply,No Supply,bullish
+071280,로체시스템즈,9360,0.5x,+12.1%,No Supply,No Supply,bullish
+084850,아이티엠반도체,6100,0.2x,+4.7%,No Supply,No Supply + Testing,bullish
+150900,파수AI,11790,0.4x,+69.2%,No Supply,No Supply,bullish
+126640,화신정공,3850,0.3x,+28.7%,No Supply,No Supply,bullish
+036630,세종텔레콤,9670,0.4x,+13.3%,Testing,Testing,bullish
+149950,아바텍,9750,0.3x,+2.1%,No Supply,No Supply + Testing,bullish
+318060,그래피,11730,0.6x,+13.9%,No Supply,No Supply,bullish
+101170,우림피티에스,9740,0.3x,+21.5%,No Supply,No Supply + Testing,bullish
+054450,텔레칩스,8490,0.4x,+7.1%,No Supply,No Supply + Testing,bullish
+032940,원익,7090,0.2x,+2.5%,No Supply,No Supply + Testing,bullish
+142210,유니트론텍,5960,0.6x,+1.5%,No Supply,No Supply,bullish
+474610,RF시스템즈,8600,2.4x,+20.6%,Effort vs Result,Effort vs Result,bullish
+323350,다원넥스뷰,15300,0.4x,+12.9%,Testing,Testing,bullish
+411080,샌즈랩,7990,0.3x,+14.9%,No Supply,No Supply,bullish
+102120,어보브반도체,6690,0.5x,+3.4%,Testing,Testing,bullish
+049520,유아이엘,3725,1.6x,+2.8%,Stopping Volume,Stopping Volume,bullish
+0015N0,아로마티카,9030,0.4x,+10.2%,No Supply,No Supply,bullish
+452190,한빛레이저,4730,0.1x,+6.6%,No Supply,No Supply + Testing,bullish
+259630,엠플러스,9000,0.2x,+6.7%,No Supply,No Supply + Testing,bullish
+282720,금양그린파워,8880,0.1x,+2.2%,No Supply,No Supply + Testing,bullish
+040300,YTN,2250,0.2x,+8.1%,Testing,Testing,bullish
+469610,이노테크,11930,0.4x,+2.9%,No Supply,No Supply + Testing,bullish
+053080,케이엔솔,8190,0.2x,+4.3%,Testing,Testing,bullish
+474650,링크솔루션,17960,0.4x,+9.1%,No Supply,No Supply + Testing,bullish
+0015S0,페스카로,10460,0.2x,+54.2%,No Supply,No Supply + Testing,bullish
+073010,케이에스피,2535,0.4x,+3.4%,No Supply,No Supply + Testing,bullish
+250060,모비스,3130,0.2x,+13.3%,No Supply,No Supply + Testing,bullish
+047560,이스트소프트,8580,0.4x,+19.7%,No Supply,No Supply,bullish
+033560,블루콤,5770,0.2x,+0.8%,No Supply,No Supply + Testing,bullish
+396470,워트,6140,0.2x,+1.3%,Testing,Testing,bullish
+146320,비씨엔씨,7500,1.7x,-11.9%,Stopping Volume,Stopping Volume,bullish
+091120,이엠텍,5530,2.5x,+5.5%,Effort vs Result,Effort vs Result,bullish
+012790,신일제약,7890,2.0x,+20.7%,Effort vs Result,Effort vs Result,bullish
+323990,박셀바이오,4070,0.3x,+2.6%,No Supply,No Supply,bullish
+322180,LS티라유텍,4355,0.5x,+10.5%,No Supply,No Supply,bullish
+381620,제닉스로보틱스,7100,0.1x,+14.6%,No Supply,No Supply + Testing,bullish
+053700,삼보모터스,3465,0.4x,+0.4%,No Supply,No Supply,bullish
+299030,하나기술,11450,0.0x,+3.4%,Testing,Testing,bullish
+038680,에스넷,4540,0.3x,+24.0%,Testing,Testing,bullish
+330350,위더스제약,6870,0.6x,+4.2%,No Supply,No Supply,bullish
+0011A0,액스비스,9510,0.2x,+7.4%,No Supply,No Supply + Testing,bullish
+037350,성도이엔지,5910,1.8x,-0.5%,Stopping Volume,Stopping Volume,bullish
+017650,대림제지,2010,2.7x,-0.4%,Stopping Volume,Stopping Volume,bullish
+475580,에이럭스,6440,0.2x,+8.5%,No Supply,No Supply,bullish
+009300,삼아제약,13580,0.4x,+2.1%,No Supply,No Supply,bullish
+072020,중앙백신,9250,0.6x,+2.8%,No Supply,No Supply,bullish
+101330,모베이스,3700,0.3x,+3.5%,Testing,Testing,bullish
+058400,KNN,6430,0.3x,+11.8%,No Supply,No Supply,bullish
+478560,블랙야크아이앤씨,3300,0.5x,+2.9%,No Supply,No Supply + Testing,bullish
+140070,서플러스글로벌,2265,0.4x,+6.8%,No Supply,No Supply + Testing,bullish
+096240,크레버스,8130,1.8x,-1.0%,Stopping Volume,Stopping Volume,bullish
+049480,오픈베이스,2615,0.3x,+26.3%,No Supply,No Supply,bullish
+302550,리메드,2675,0.3x,+6.9%,No Supply,No Supply,bullish
+234300,에스트래픽,2880,0.4x,+2.9%,No Supply,No Supply + Testing,bullish
+365330,에스와이스틸텍,1578,0.3x,+3.1%,Testing,Testing,bullish
+066430,아이로보틱스,2010,0.2x,+10.0%,No Supply,No Supply + Testing,bullish
+162300,신스틸,1860,0.5x,+4.7%,No Supply,No Supply,bullish
+066310,큐에스아이,8370,0.2x,+9.8%,No Supply,No Supply,bullish
+007820,엠엑스로보틱스,3140,0.5x,+7.3%,Testing,Testing,bullish
+062970,한국첨단소재,2440,0.3x,+8.8%,No Supply,No Supply,bullish
+037030,파워넷,2865,0.7x,+1.1%,No Supply,No Supply,bullish
+039980,폴라리스AI,5030,0.2x,+8.7%,No Supply,No Supply,bullish
+253840,수젠텍,4155,0.4x,+2.9%,No Supply,No Supply,bullish
+0007J0,인벤테라,8780,0.5x,+6.1%,No Supply,No Supply,bullish
+263800,데이타솔루션,4145,0.5x,+7.6%,No Supply,No Supply + Testing,bullish
+053280,예스24,2700,1.7x,-0.5%,Stopping Volume,Stopping Volume,bullish
+060590,씨티씨바이오,2765,0.4x,+0.8%,No Supply,No Supply + Testing,bullish
+222110,팬젠,4760,0.3x,+6.2%,No Supply,No Supply + Testing,bullish
+092300,현우산업,3185,0.5x,+15.3%,No Supply,No Supply + Testing,bullish
+067370,선바이오,5210,2.8x,-2.6%,Stopping Volume,Stopping Volume,bullish
+104620,노랑풍선,3760,0.1x,+4.2%,Testing,Testing,bullish
+417970,모델솔루션,9880,0.4x,+7.8%,No Supply,No Supply + Testing,bullish
+039420,케이엘넷,2650,0.2x,+3.4%,Testing,Testing,bullish
+348150,고바이오랩,3055,0.7x,+10.1%,No Supply,No Supply,bullish
+048770,TPC로보틱스,3825,0.1x,+5.5%,No Supply,No Supply + Testing,bullish
+054930,유신,19530,0.4x,+6.1%,No Supply,No Supply,bullish
+241790,티이엠씨씨엔에스,5830,0.6x,+0.2%,No Supply,No Supply,bullish
+111710,남화산업,2840,1.6x,+0.6%,Stopping Volume,Stopping Volume,bullish
+045340,토탈소프트,6830,0.5x,+5.5%,No Supply,No Supply,bullish
+238120,얼라인드,3990,2.8x,+39.1%,Effort vs Result,Effort vs Result,bullish
+027050,코리아나,1426,0.2x,+11.8%,Testing,Testing,bullish
+251630,브이원텍,3565,0.2x,+6.5%,No Supply,No Supply,bullish
+424960,스마트레이더시스템,3395,0.2x,+18.9%,No Supply,No Supply,bullish
+199550,레이저옵텍,3695,0.6x,+18.9%,No Supply,No Supply,bullish
+273640,와이엠텍,5010,7.0x,+1.9%,Effort vs Result,Effort vs Result,bullish
+448710,코츠테크놀로지,10240,0.5x,+6.7%,No Supply,No Supply,bullish
+033320,제이씨현시스템,2795,0.6x,+1.0%,No Supply,No Supply,bullish
+260930,씨티케이,2685,0.4x,+27.4%,No Supply,No Supply,bullish
+396270,넥스트칩,1624,0.4x,+1.6%,No Supply,No Supply,bullish
+044340,위닉스,2990,0.3x,+16.0%,No Supply,No Supply + Testing,bullish
+064800,포니링크,2035,0.5x,+2.5%,No Supply,No Supply,bullish
+0004V0,엔비알모션,4720,0.3x,+7.7%,No Supply,No Supply + Testing,bullish
+068330,일신바이오,1144,3.4x,+11.8%,Effort vs Result,Effort vs Result,bullish
+288180,케이피항공산업,6960,0.5x,+15.1%,No Supply,No Supply,bullish
+299170,더블유에스아이,1224,0.6x,+4.4%,No Supply,No Supply,bullish
+059270,해성에어로보틱스,4620,0.4x,+5.4%,No Supply,No Supply + Testing,bullish
+391710,코닉오토메이션,1186,0.3x,+12.2%,No Supply,No Supply,bullish
+294140,레몬,2000,2.2x,-10.9%,Stopping Volume,Stopping Volume,bullish
+307280,원바이오젠,6920,0.3x,+14.7%,No Supply,No Supply,bullish
+109080,옵티시스,8690,0.4x,+5.8%,Testing,Testing,bullish
+086040,바이오톡스텍,3050,4.9x,+33.8%,Effort vs Result,Effort vs Result,bullish
+094940,푸른로보틱스,5720,0.2x,+9.2%,No Supply,No Supply,bullish
+015710,코콤,2715,0.6x,+1.4%,No Supply,No Supply,bullish
+430690,한싹,4400,0.2x,+15.6%,No Supply,No Supply,bullish
+317830,에스피시스템스,4360,0.4x,+7.9%,No Supply,No Supply,bullish
+189980,흥국에프엔비,1150,2.2x,+5.8%,Stopping Volume,Stopping Volume,bullish
+227950,엔투텍,1331,0.6x,+1.2%,No Supply,No Supply,bullish
+065170,비엘팜텍,1640,0.5x,+0.9%,No Supply,No Supply,bullish
+453860,에이에스텍,7120,0.1x,+8.1%,No Supply,No Supply,bullish
+129890,앱코,993,0.2x,+6.4%,No Supply,No Supply + Testing,bullish
+054300,팬스타엔터프라이즈,729,2.1x,-13.9%,Stopping Volume,Stopping Volume,bullish
+199480,뱅크웨어글로벌,4150,12.3x,+25.7%,Effort vs Result,Effort vs Result,bullish
+434480,모니터랩,3425,0.3x,+12.0%,No Supply,No Supply,bullish
+452400,이닉스,4505,0.2x,+1.6%,Testing,Testing,bullish
+094970,제이엠티,2415,0.4x,+0.2%,No Supply,No Supply,bullish
+256150,한독크린텍,4940,0.3x,+2.1%,No Supply,No Supply + Testing,bullish
+050110,캠시스,6790,0.0x,+5.7%,Testing,Testing,bullish
+311690,CJ 바이오사이언스,3025,1.5x,-9.6%,Stopping Volume,Stopping Volume,bullish
+038070,서린바이오,4015,0.6x,+10.1%,No Supply,No Supply,bullish
+099410,동방선기,2670,0.3x,+9.2%,No Supply,No Supply + Testing,bullish
+027830,대성창투,3415,0.3x,+5.0%,Testing,Testing,bullish
+289220,자이언트스텝,1649,0.2x,+26.7%,No Supply,No Supply,bullish
+239610,에이치엘사이언스,6610,0.2x,+7.5%,Testing,Testing,bullish
+237820,플레이디,2715,0.2x,+21.8%,No Supply,No Supply + Testing,bullish
+153460,네이블,5260,2.5x,+8.6%,Stopping Volume,Stopping Volume,bullish
+064480,브리지텍,2830,0.4x,+20.3%,No Supply,No Supply + Testing,bullish
+173940,에프엔씨엔터,2175,0.2x,+2.3%,Testing,Testing,bullish
+225220,제놀루션,1736,0.3x,+1.9%,Testing,Testing,bullish
+099390,브레인즈컴퍼니,3990,0.1x,+18.4%,Testing,Testing,bullish
+084650,랩지노믹스,2210,0.2x,+3.9%,No Supply,No Supply,bullish
+038950,파인디지털,3175,0.0x,+10.4%,No Supply,No Supply + Testing,bullish
+078590,휴림에이텍,3170,0.1x,+10.3%,Testing,Testing,bullish
+068050,팬엔터테인먼트,1133,0.2x,+9.0%,No Supply,No Supply,bullish
+131220,대한과학,4185,0.1x,+11.4%,Testing,Testing,bullish
+075130,플랜티넷,1921,0.5x,+2.7%,Testing,Testing,bullish
+301300,바이브컴퍼니,2085,0.3x,+8.6%,No Supply,No Supply + Testing,bullish
+082850,우리바이오,3125,2.0x,-13.6%,Stopping Volume,Stopping Volume,bullish
+900070,글로벌에스엠,1115,2.6x,+9.1%,Effort vs Result,Effort vs Result,bullish
+087600,픽셀플러스,3600,0.4x,+2.8%,Testing,Testing,bullish
+057030,YBM넷,1781,0.5x,+9.9%,No Supply,No Supply,bullish
+016670,디모아,2760,0.2x,+7.9%,Testing,Testing,bullish
+408900,스튜디오미르,854,0.3x,+0.0%,No Supply,No Supply,bullish
+304840,타임X AI,1669,0.1x,+8.8%,No Supply,No Supply,bullish
+317240,TS트릴리온,4795,0.2x,+5.0%,Testing,Testing,bullish
+104200,NHN벅스,1809,2.1x,-18.1%,Stopping Volume,Stopping Volume,bullish
+128540,에코캡,982,0.4x,+0.7%,No Supply,No Supply,bullish
+069920,엑시온그룹,1073,9.0x,-31.7%,Effort vs Result,Effort vs Result,bullish
+140430,카티스,2385,0.1x,+0.5%,No Supply,No Supply,bullish
+298060,풍전약품,2380,0.2x,+3.8%,Testing,Testing,bullish
+039740,한국정보공학,3255,0.1x,+15.6%,No Supply,No Supply,bullish
+317120,라닉스,1481,0.3x,+11.2%,No Supply,No Supply,bullish
+088340,유라클,5830,0.3x,+9.4%,No Supply,No Supply,bullish
+032280,삼일,1562,8.7x,+18.0%,Effort vs Result,Effort vs Result,bullish
+065370,위세아이텍,3445,0.3x,+17.8%,No Supply,No Supply,bullish
+297570,아틀라스링크,3660,0.2x,+1.6%,Testing,Testing,bullish
+188040,바이오포트,5350,3.4x,+3.0%,Effort vs Result,Effort vs Result,bullish
+362990,드림인사이트,1423,0.2x,+9.2%,Testing,Testing,bullish
+206560,덱스터,1832,0.1x,+2.7%,No Supply,No Supply + Testing,bullish
+007720,소노스퀘어,1170,0.3x,+9.0%,No Supply,No Supply,bullish
+274400,이노시뮬레이션,2580,0.2x,+15.1%,Testing,Testing,bullish
+002680,한탑,3010,0.3x,+1.9%,Testing,Testing,bullish
+378800,샤페론,2410,0.7x,+2.9%,No Supply,No Supply,bullish
+130740,티피씨글로벌,1977,0.5x,+5.3%,No Supply,No Supply,bullish
+424760,벨로크,2240,0.5x,+15.8%,No Supply,No Supply,bullish
+048470,대동스틸,2265,1.5x,-5.0%,Stopping Volume,Stopping Volume,bullish
+438700,버넥트,1872,0.2x,+24.4%,No Supply,No Supply,bullish
+018700,졸스,1247,0.1x,+7.8%,Testing,Testing,bullish
+154030,아시아종묘,1719,0.3x,+11.2%,Testing,Testing,bullish
+032080,아즈텍WB,1955,0.5x,+8.1%,No Supply,No Supply + Testing,bullish
+043360,디지아이,2250,2.0x,+5.6%,Effort vs Result,Effort vs Result,bullish
+440320,오픈놀,2000,0.3x,+6.2%,No Supply,No Supply,bullish
+254120,자비스,3120,3.0x,-16.9%,Stopping Volume,Stopping Volume,bullish
+137940,넥스트아이,1927,0.2x,+0.6%,No Supply,No Supply + Testing,bullish
+195990,루트K,1076,0.2x,+3.3%,Testing,Testing,bullish
+383930,디티앤씨알오,1355,2.8x,-30.0%,Stopping Volume,Stopping Volume,bullish
+079950,인베니아,1248,2.9x,-4.4%,Effort vs Result,Effort vs Result,bullish
+477380,미래에셋비전스팩4호,2090,0.0x,+0.4%,Testing,Testing,bullish
+054220,비츠로시스,1255,0.0x,+12.6%,Testing,Testing,bullish
+225590,패션플랫폼,3200,0.2x,+9.6%,No Supply,No Supply + Testing,bullish
+477340,에이치엠씨제7호스팩,2080,1.5x,+0.6%,Stopping Volume,Stopping Volume,bullish
+239340,이스트에이드,2800,0.0x,+41.6%,No Supply,No Supply + Testing,bullish
+479880,한국제15호스팩,2070,4.0x,-0.1%,Stopping Volume,Stopping Volume,bullish
+103230,에스앤더블류,1870,0.5x,+16.8%,No Supply,No Supply,bullish
+0134X0,대신밸런스제20호스팩,1987,2.3x,+0.2%,Stopping Volume,Stopping Volume,bullish
+354200,엔젠바이오,812,0.2x,+1.5%,No Supply,No Supply,bullish
+477760,DB금융스팩12호,2085,0.5x,+0.5%,Testing,Testing,bullish
+487360,신한제14호스팩,2035,0.5x,+0.0%,No Supply,No Supply,bullish
+303030,지니틱스,1200,0.2x,+20.1%,No Supply,No Supply,bullish
+486630,KB제30호스팩,2055,0.0x,+0.2%,Testing,Testing,bullish
+0129K0,신한제18호스팩,1962,2.6x,-0.2%,Effort vs Result,Effort vs Result,bullish
+484130,하나34호스팩,2040,0.0x,+0.1%,Testing,Testing,bullish
+131760,파인텍,1017,0.2x,+0.2%,No Supply,No Supply,bullish
+065770,CS,810,0.1x,+7.6%,No Supply,No Supply,bullish
+0041J0,엘에스스팩1호,1977,1.8x,-0.4%,Stopping Volume,Stopping Volume,bullish
