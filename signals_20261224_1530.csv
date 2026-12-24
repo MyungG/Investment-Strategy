@@ -1,0 +1,8 @@
+﻿ticker,name,price,ma50,vs_ma50,vol_ratio,trend_score,pattern,pivot_price,distance,vol_dryup,market,range1,range2,range3,contraction,vol_contraction,bottom1,bottom2,neckline,dist_from_neckline
+181710,NHN,77000,60521,+27.2%,0.8x,7/7,Pivot Setup,75600.0,+1.9%,0.8x avg,KOSPI,,,,,,,,,
+020560,아시아나항공,8550,8088,+5.7%,0.0x,6/7,Pivot Setup,8720.0,-1.9%,0.0x avg,KOSPI,,,,,,,,,
+000400,롯데손해보험,2660,2546,+4.4%,0.3x,7/7,VCP,,,,KOSPI,34.8%,14.5%,10.0%,29% of initial,True,,,,
+000700,유수홀딩스,12850,7316,+75.6%,0.1x,7/7,Pivot Setup,12890.0,-0.3%,0.7x avg,KOSPI,,,,,,,,,
+031980,피에스케이홀딩스,157700,148202,+6.4%,0.7x,6/7,Double Bottom,,,,KOSDAQ,,,,,,115000.0,120600.0,152600.0,+3.3%
+036540,SFA반도체,9370,8554,+9.5%,0.4x,7/7,Double Bottom,,,,KOSDAQ,,,,,,7980.0,8020.0,9500.0,-1.4%
+013990,아가방컴퍼니,4970,4949,+0.4%,0.1x,6/7,Double Bottom,,,,KOSDAQ,,,,,,4480.0,4550.0,4750.0,+4.6%
