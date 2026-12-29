@@ -1,0 +1,10 @@
+﻿ticker,name,price,ma50,vs_ma50,vol_ratio,trend_score,pattern,pivot_price,distance,vol_dryup,market,range1,range2,range3,contraction,vol_contraction,bottom1,bottom2,neckline,dist_from_neckline
+138040,메리츠금융지주,138300,127428,+8.5%,1.0x,7/7,Pivot Setup,137000.0,+0.9%,0.7x avg,KOSPI,,,,,,,,,
+005830,DB손해보험,177800,170914,+4.0%,0.5x,6/7,Pivot Setup,179900.0,-1.2%,0.5x avg,KOSPI,,,,,,,,,
+181710,NHN,78700,61527,+27.9%,0.8x,7/7,Pivot Setup,78700.0,+0.0%,0.7x avg,KOSPI,,,,,,,,,
+020560,아시아나항공,8550,8140,+5.0%,0.0x,6/7,Pivot Setup,8720.0,-1.9%,0.0x avg,KOSPI,,,,,,,,,
+000400,롯데손해보험,2660,2552,+4.2%,0.3x,7/7,VCP,,,,KOSPI,29.9%,14.4%,7.5%,25% of initial,True,,,,
+000700,유수홀딩스,12860,7579,+69.7%,0.1x,7/7,Pivot Setup,12890.0,-0.2%,0.5x avg,KOSPI,,,,,,,,,
+031980,피에스케이홀딩스,153200,146418,+4.6%,1.0x,6/7,Double Bottom,,,,KOSDAQ,,,,,,115000.0,120600.0,152600.0,+0.4%
+036540,SFA반도체,9570,8558,+11.8%,0.6x,7/7,Double Bottom,,,,KOSDAQ,,,,,,7980.0,8020.0,9500.0,+0.7%
+079650,서산,6770,6400,+5.8%,2.2x,7/7,Pivot Setup,6730.0,+0.6%,0.7x avg,KOSDAQ,,,,,,,,,
