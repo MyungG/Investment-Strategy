@@ -1,0 +1,10 @@
+﻿ticker,name,price,ma50,vs_ma50,vol_ratio,trend_score,pattern,bottom1,bottom2,neckline,dist_from_neckline,box_high,box_range,breakout,pivot_dryup,market,pivot_price,distance,vol_dryup,range1,range2,range3,contraction,vol_contraction
+068270,셀트리온,232000,210222,+10.4%,1.5x,7/7,Double Bottom + Flat Base Breakout,202500.0,207500.0,226500.0,+2.4%,227500.0,11.0%,+2.0%,False,KOSPI,,,,,,,,
+005830,DB손해보험,177600,170658,+4.1%,0.4x,6/7,Pivot Setup,,,,,,,,,KOSPI,179900.0,-1.3%,0.4x avg,,,,,
+294870,IPARK현대산업개발,27500,24576,+11.9%,0.6x,6/7,Pivot Setup,,,,,,,,,KOSPI,27800.0,-1.1%,0.8x avg,,,,,
+020560,아시아나항공,8550,8171,+4.6%,0.0x,6/7,Pivot Setup,,,,,,,,,KOSPI,8720.0,-1.9%,0.0x avg,,,,,
+000400,롯데손해보험,2655,2555,+3.9%,0.3x,7/7,VCP,,,,,,,,,KOSPI,,,,29.8%,17.7%,7.5%,25% of initial,True
+000700,유수홀딩스,12860,7714,+66.7%,0.2x,7/7,Pivot Setup,,,,,,,,,KOSPI,12890.0,-0.2%,0.5x avg,,,,,
+031980,피에스케이홀딩스,152500,145978,+4.5%,0.9x,6/7,Double Bottom,115000.0,120600.0,152600.0,-0.1%,,,,,KOSDAQ,,,,,,,,
+036540,SFA반도체,9270,8572,+8.1%,0.8x,7/7,Double Bottom,7980.0,8020.0,9500.0,-2.4%,,,,,KOSDAQ,,,,,,,,
+273060,와이즈버즈,10580,5102,+107.4%,0.4x,6/7,Pivot Setup,,,,,,,,,KOSDAQ,10730.0,-1.4%,0.4x avg,,,,,
